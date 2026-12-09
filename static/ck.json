@@ -1,0 +1,15 @@
+{
+	"slug": "strangers",
+	"name": "Strangers",
+	"version": "1.0.0",
+	"blurb": "A body of autobiographical writing about encounters with strangers, dating and veganism, drafted as chapters with notes on publishers.",
+	"repo": "wolfwdavid/ck-strangers",
+	"live": "https://wolfwdavid.github.io/ck-strangers/",
+	"data": {
+		"kind": "collection",
+		"notes": 15,
+		"images": 0,
+		"documents": 0,
+		"media": 0
+	}
+}
